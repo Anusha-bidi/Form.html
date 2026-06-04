@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORMS</title>
+</head>
+<body>
+    <h1>HTML Forms with all form tags and input types</h1>
+    <br><br>
+    <form>
+        <br><br>
+        <fieldset>
+            <legend>Basic Inputs</legend>
+            <label for="text">Text Input</label>
+            <input type="text" id="text" name="text">
+            <br><br>
+            <label for="password">Password Input</label>
+            <input type="password" id="password" name="password">
+            <br><br>
+            <label for="email">Email Input</label>
+            <input type="email" id="email" name="email">
+            <br><br>
+            <label for="number">Number Input</label>
+            <input type="number" id="number" name="number">
+            <br><br>
+            <label for="tel">Telephone Input</label>
+            <input type="tel" id="tel" name="tel">
+            <br><br>
+            <label for="url">URL Input</label>
+            <input type="url" id="url" name="url">
+            <br><br>
+            <label for="search">Search Input</label>
+            <input type="search" id="search" name="search">
+        </fieldset>
+
+        <br><br>
+        <fieldset>
+            <legend>Date and Time Inputs</legend>
+            <label for="date">Date Input</label>
+            <input type="date" id="date" name="date">
+            <br><br>
+            <label for="time">Time Input</label>
+            <input type="time" id="time" name="time">
+            <br><br>
+            <label for="datetime-local">Datetime Local Input</label>
+            <input type="datetime-local" id="datetime-local" name="datetime-local">
+            <br><br>
+            <label for="month">Month Input</label>
+            <input type="month" id="month" name="month">
+            <br><br>
+            <label for="week">Week Input</label>
+            <input type="week" id="week" name="week">
+        </fieldset>
+
+        <br><br>
+        <fieldset>
+            <legend>Selection controls</legend>
+            <label for="gender">Gender:</label>
+            <label>
+                <input type="radio" name="gender" value="male"> Male
+            </label>
+    
+            <label>
+                <input type="radio" name="gender" value="female"> Female
+            </label>
+            
+            <label>
+                <input type="radio" name="gender" value="other"> Other
+            </label>
+            <br><br>
+            <label for="skills">Skills:</label>
+            <label>
+                <input type="checkbox" name="skills" value="HTML"> HTML
+            </label>
+            <br><br>
+            <label>
+                <input type="checkbox" name="skills" value="CSS"> CSS
+            </label>
+            <br><br>
+            <label>
+                <input type="checkbox" name="skills" value="JavaScript"> JavaScript
+            </label>
+            <br><br>
+            <label for="range">Range Input</label>
+            <input type="range" id="range" name="range">
+            <br><br>
+            <label for="color">Color Input</label>  
+            <input type="color" id="color" name="color">
+            <br><br>
+        </fieldset>
+        
+        <br><br>
+        <fieldset>
+            <legend>File Upload</legend>
+            <label for="file">Upload a file:</label>
+            <input type="file" id="file" name="file" accept=".jpg, .jpeg, .png, .pdf">
+        </fieldset>
+        <br><br>
+        
+        <fieldset>
+            <legend>Comments</legend>
+            <label for="comments">Comments:</label>
+            <br><br>
+            <textarea id="comments" name="comments" rows="4" cols="50">
+            </textarea>
+        </fieldset>
+
+        <br><br>
+        <fieldset>
+            <legend>select options</legend>
+            <label for="country">Country:</label>
+            <select id="country" name="country">
+                <option value="usa">United States</option>
+                <option value="canada">Canada</option>
+                <option value="mexico">Mexico</option>
+            </select>
+            <br><br>
+            <label for="languages">Languages:</label>
+            <select id="languages" name="languages" multiple>
+                <option value="english">English</option>
+                <option value="spanish">Spanish</option>
+                <option value="french">French</option>
+            </select>
+        </fieldset>
+
+        <br><br>
+        <fieldset>
+            <legend>Datalist Example</legend>
+            <label for="browser">Choose your browser:</label>
+            <input list="browsers" id="browser" name="browser">
+            <datalist id="browsers">
+                <option value="Google Chrome">
+                <option value="Mozilla Firefox">
+                <option value="Microsoft Edge">
+                <option value="Safari">
+                    </option>
+            </datalist>
+        </fieldset>
+
+        <br><br>
+        <fieldset>
+            <legend>Progress and Meter</legend>
+            <label for="progress">Progress:</label>
+            <progress id="progress" name="progress" value="60" max="100"></progress>
+            <br><br>
+            <label for="meter">Meter:</label>
+            <meter id="meter" name="meter" value="60" min="0" max="100"></meter>
+        </fieldset>
+
+        <br><br>
+        <fieldset>
+            <legend>Output example</legend>
+            <label for="result">Result: input1 + input2</label>
+            <output id="result" name="result" input1="number1" input2="number2"></output>
+        </fieldset>
+
+        <br><br>
+        <fieldset>
+            <legend>Buttons</legend>
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+            <button type="click">Click Me</button>
+            <button type="normal">Normal Button</button>
+            <button type="reset">Reset Button</button>
+        </fieldset>
+
+    </form>
+</body>
+</html>
